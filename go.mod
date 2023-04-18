@@ -1,4 +1,4 @@
-module git.torproject.org/pluggable-transports/meek.git
+module gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/meek.git
 
 go 1.13
 
